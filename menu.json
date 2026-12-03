@@ -1,0 +1,13 @@
+[
+    {"name": "Chicken 65", "price": 14.99, "calories": 350, "protein": 30, "carbs": 12, "fat": 20},
+    {"name": "Chilli Chicken", "price": 15.99, "calories": 320, "protein": 30, "carbs": 14, "fat": 16},
+    {"name": "Veg Manchuria", "price": 12.99, "calories": 280, "protein": 7, "carbs": 30, "fat": 15},
+    {"name": "Veg Fried Rice", "price": 12.99, "calories": 440, "protein": 8, "carbs": 70, "fat": 14},
+    {"name": "Veg Noodles", "price": 12.99, "calories": 440, "protein": 9, "carbs": 68, "fat": 15},
+    {"name": "Egg Fried Rice", "price": 13.99, "calories": 480, "protein": 12, "carbs": 70, "fat": 17},
+    {"name": "Egg Noodles", "price": 13.99, "calories": 490, "protein": 13, "carbs": 68, "fat": 18},
+    {"name": "Chicken Fried Rice", "price": 14.99, "calories": 530, "protein": 24, "carbs": 68, "fat": 18},
+    {"name": "Chicken Noodles", "price": 14.99, "calories": 540, "protein": 25, "carbs": 66, "fat": 19},
+    {"name": "Chicken Shawarma", "price": 12.99, "calories": 530, "protein": 36, "carbs": 40, "fat": 25},
+    {"name": "Paneer Shawarma", "price": 11.99, "calories": 550, "protein": 21, "carbs": 42, "fat": 33}
+]
